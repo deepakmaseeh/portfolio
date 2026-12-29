@@ -9,6 +9,11 @@
 
 html{
   scroll-behavior:smooth;
+  background: #fff;
+}
+body{
+  background: #fff;
+  color: #111;
 }
 .max-width {
   max-width: 1300px;
@@ -396,16 +401,16 @@ section .title::after {
 }
 
 .skills-content .right .css::before{
-  width: 70%;
+  width: 85%;
 }
 .skills-content .right .js::before{
-  width: 50%;
+  width: 85%;
 }
 .skills-content .right .python::before{
-  width: 40%;
+  width: 85%;
 }
 .skills-content .right .c::before{
-  width: 70%;
+  width: 80%;
 }
 .skills-content .right .GD::before{
   width: 80%;
@@ -414,7 +419,7 @@ section .title::after {
   width: 80%;
 }
 .skills-content .right .mysql::before{
-  width: 50%;
+  width: 80%;
 }
 
 .skills .skills-content .left p{
@@ -423,7 +428,32 @@ section .title::after {
 
 /* Teams section Styling */
 .teams .title::after{
-  content: "Who with me";
+  content: "selected work";
+}
+
+.teams .carousel .card .project-icon{
+  font-size: 42px;
+  color: #ff3535;
+  margin-bottom: 8px;
+}
+
+.teams .carousel .card:hover .project-icon{
+  color: #fff;
+}
+
+.teams .carousel .card a{
+  display: inline-block;
+  margin-top: 12px;
+  color: #ff3535;
+  font-weight: 500;
+}
+
+.teams .carousel .card:hover a{
+  color: #fff;
+}
+
+.contact .contact-content .info .sub-title a{
+  color: #333;
 }
 
 .teams .carousel .card{

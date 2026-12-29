@@ -27,14 +27,14 @@ $(document).ready(function(){
     
     // typing Animation script
         var typed = new Typed(".typing", {
-            strings: ["","Developer", "Graphic Designer", "hacker", "Freelancer", "Photographer"],
+            strings: ["","Full Stack Developer", "AI Engineer", "Graphic Designer", "Freelancer", "Photographer"],
             typeSpeed: 100,
             backSpeed:65,
             loop:true
         });
 
         var typed = new Typed(".typing-2", {
-            strings: ["","Developer", "Graphic Designer", "hacker", "Freelancer", "Photographer"],
+            strings: ["","Full Stack Developer", "AI Engineer", "Graphic Designer", "Freelancer", "Photographer"],
             typeSpeed: 100,
             backSpeed:65,
             loop:true
@@ -45,7 +45,8 @@ $(document).ready(function(){
     $('.carousel').owlCarousel({
         margin: 20,
         loop: true,
-        autoplayTimeOut: 2000,
+        autoplay: true,
+        autoplayTimeout: 2500,
         autoplayHoverPause: true,
         responsive:{
             0:{
